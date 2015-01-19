@@ -1,4 +1,4 @@
-Welcome to the ImageMaps developer Wiki.
+Welcome to the EWSoftware ImageMaps project developer Wiki.
 
 ## System Requirements
 In order to use the EWSofware Image Map Library you will need Visual Studio 2010 or later.
