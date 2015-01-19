@@ -13,7 +13,7 @@ existing behavior cannot be changed or about particular implementation constrain
 1. Unless it is a trivial change such as a typo or minor fix, make sure that there is a corresponding issue for
 your change first.  If there isn't, create one.
 2. Create a fork in GitHub
-3. Create a branch off the master branch.  Name it something that that makes sense, such as *issue-123* or
+3. Create a branch off the master branch.  Name it something that makes sense, such as *issue-123* or
 *githubUserID-issue*.  This makes it easy for everyone to figure out what the branch is used for.  It also makes
 it easier to isolate your changes from incoming changes from the origin.
 4. Commit your changes and push your changes to GitHub.
@@ -24,7 +24,7 @@ In general, use the Visual Studio defaults.  Take a look at the existing code to
 
 1. In source code, use four spaces for indentation, no tabs.
 2. For XML, XAML, HTML, and similar file types, use 2 spaces for indentation and do use tabs.
-3. Namespace imports should be specified at the top of the file, outside of the `namespace` declarations, and
+3. Namespace imports should be specified at the top of the file, outside of the `namespace` declaration, and
 should be sorted alphabetically.  Place `System.` namespaces at the top and blank lines between different top
 level groups.  Remove any unused namespaces to avoid unnecessary clutter.
 4. Use Allman style braces where each brace begins on a new line. A single line statement block can go without
