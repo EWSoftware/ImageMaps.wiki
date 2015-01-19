@@ -17,6 +17,8 @@ In order to build the source code you will need the following tools:
 
 *Doc* - This folder contains the documentation project for the library.
 
+*NuGet* - The files used to generate the NuGet packages.
+
 *Source* - This folder contains the source code for the web and Windows forms Image Map library projects.
 
 ## Building the Projects
