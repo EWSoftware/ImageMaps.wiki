@@ -1,4 +1,4 @@
-# Issues
+## Issues
 If you don't feel like working on the code yourself, filing an issue and letting me handle the change is fine.
 You don't need to file an issue for trivial changes (i.e. typos, minor fixes, etc.).  Just send a pull request
 if it's small.
@@ -9,7 +9,7 @@ just let it be known on the issue thread.  Giving me a chance to review the issu
 prevents you from wasting time on something that cannot be implemented.  For example, I might let you know why
 existing behavior cannot be changed or about particular implementation constraints you need to keep in mind, etc.
 
-# Contributing to the Project
+## Contributing to the Project
 1. Unless it is a trivial change such as a typo or minor fix, make sure that there is a corresponding issue for
 your change first.  If there isn't, create one.
 2. Create a fork in GitHub
@@ -19,7 +19,7 @@ it easier to isolate your changes from incoming changes from the origin.
 4. Commit your changes and push your changes to GitHub.
 5. Create a pull request against the origin's master branch.
 
-# Coding Style
+## Coding Style
 In general, use the Visual Studio defaults.  Take a look at the existing code to see the styles in use.
 
 1. In source code, use four spaces for indentation, no tabs.
