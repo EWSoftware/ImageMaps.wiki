@@ -6,12 +6,10 @@ Welcome to the **EWSoftware ImageMaps** project developer Wiki.
 - [Making a Donation](#making-a-donation)
 
 ## System Requirements
-In order to use the EWSofware Image Map Library you will need Visual Studio 2010 or later.
-
 In order to build the source code you will need the following tools:
 
 * Required:
-  - Visual Studio 2010 SP1 or later.  Required to build the projects for the library and demos.
+  - Visual Studio 2022 or later.  Required to build the projects for the library and demos.
 * Optional:
   - [Sandcastle Help File Builder](https://github.com/EWSoftware/SHFB).  Used to build the help file.
 
